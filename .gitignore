@@ -1,0 +1,33 @@
+# macOS and editor noise
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# AWS CLI and generated local state
+.aws/
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+crash.*.log
+
+# Logs and temporary output
+*.log
+tmp/
+temp/
+
+# Python cache from helper scripts
+__pycache__/
+*.py[cod]
+
+# Keep evidence intentional: add only redacted screenshots to the repo.
+screenshots/raw/
+screenshots/private/

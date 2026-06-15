@@ -1,0 +1,45 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ReadSecurityServices",
+      "Effect": "Allow",
+      "Action": [
+        "access-analyzer:List*",
+        "access-analyzer:Get*",
+        "cloudtrail:Describe*",
+        "cloudtrail:Get*",
+        "cloudtrail:List*",
+        "config:Describe*",
+        "config:Get*",
+        "config:List*",
+        "guardduty:Describe*",
+        "guardduty:Get*",
+        "guardduty:List*",
+        "iam:GenerateCredentialReport",
+        "iam:Get*",
+        "iam:List*",
+        "kms:Describe*",
+        "kms:Get*",
+        "kms:List*",
+        "logs:Describe*",
+        "logs:FilterLogEvents",
+        "s3:GetAccountPublicAccessBlock",
+        "s3:GetBucketAcl",
+        "s3:GetBucketEncryption",
+        "s3:GetBucketLocation",
+        "s3:GetBucketLogging",
+        "s3:GetBucketPolicy",
+        "s3:GetBucketPolicyStatus",
+        "s3:GetBucketPublicAccessBlock",
+        "s3:GetBucketVersioning",
+        "s3:ListAllMyBuckets",
+        "s3:ListBucket",
+        "securityhub:Describe*",
+        "securityhub:Get*",
+        "securityhub:List*"
+      ],
+      "Resource": "*"
+    }
+  ]
+}
